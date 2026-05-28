@@ -1,0 +1,17 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "MeuSQL",
+            "database": "${workspaceFolder:Aprender Sozinha}/SQL"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "SQL",
+            "database": "${workspaceFolder:Aprender Sozinha}/SQL"
+        }
+    ],
+    "sqltools.useNodeRuntime": false
+}
