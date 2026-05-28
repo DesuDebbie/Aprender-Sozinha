@@ -1,0 +1,6 @@
+Nome: Inês, Departamento: IT, Salário: 1500 euros, Ativo: True
+Nome: João, Departamento: Recursos Humanos, Salário: 1200 euros, Ativo: True
+Nome: Maria, Departamento: Marketing, Salário: 1300 euros, Ativo: False
+Nome: Carlos, Departamento: Vendas, Salário: 1100 euros, Ativo: True
+Nome: Sofia, Departamento: Financeiro, Salário: 1400 euros, Ativo: False
+Nome: Francisco, Departamento: Logística, Salário: 1250 euros, Ativo: True
